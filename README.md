@@ -41,19 +41,32 @@ I am a Business Intelligence and Data Engineering student based in **Tunis, Tuni
 
 <h3 align="center">Languages, Frameworks & Tools</h3>
 
-- **Backend, Data & Mobile Languages / APIs**
+- **Backend, Data, Systems & AI**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,php,dart,fastapi,flask" alt="Backend and Data stack" />
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,ts,js,java,php,dart,bash,arduino,fastapi,flask,pytorch" alt="Backend, Systems and AI stack" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/PL%2FSQL-F80000?style=flat-square&logo=oracle&logoColor=white" alt="PL/SQL" />
+  <img src="https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="DAX" />
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt" />
+  <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow" />
+  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLOv8" />
 </p>
 
-- **Frontend & Mobile**
+- **Frontend, 3D & Mobile**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,flutter,tailwind,html,css" alt="Frontend and Mobile stack" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,flutter,threejs,tailwind,html,css" alt="Frontend, 3D and Mobile stack" />
 </p>
 
 - **Databases, Containers & Tools**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,github,postman,linux,vscode" alt="Databases and DevOps tools" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,docker,git,github,postman,linux,vscode,latex" alt="Databases and DevOps tools" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />
+  <img src="https://img.shields.io/badge/Oracle_XE-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle XE" />
 </p>
 
 ---
